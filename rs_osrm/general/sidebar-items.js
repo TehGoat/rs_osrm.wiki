@@ -1,1 +1,0 @@
-initSidebarItems({"enum":[["Approach",""]],"struct":[["Annotation",""],["Bearing",""],["Coordinate",""],["GeneralOptions",""],["Intersections",""],["Lanes",""],["Maneuver",""],["MetaData",""],["Route",""],["RouteLeg",""],["Step",""],["Waypoint",""]]});

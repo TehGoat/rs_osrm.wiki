@@ -1,1 +1,0 @@
-initSidebarItems({"enum":[["Algorithm",""],["Boolean",""],["Status",""]],"mod":[["general",""],["match_api",""],["nearest",""],["route",""],["table",""],["tile",""],["trip",""]],"struct":[["EngineConfig",""],["Osrm",""]]});

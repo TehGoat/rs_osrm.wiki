@@ -1,1 +1,0 @@
-initSidebarItems({"enum":[["Annotations",""],["FallbackCoordinate",""],["Gap",""]],"struct":[["MatchRequest",""],["MatchResult",""],["MatchRoute",""],["MatchWaypoint",""]]});

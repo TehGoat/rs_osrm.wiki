@@ -1,0 +1,1 @@
+initSidebarItems({"enum":[["AnnotationsType",""],["GeometriesType",""],["OverviewType",""]],"struct":[["RouteRequest",""],["RouteResult",""]]});

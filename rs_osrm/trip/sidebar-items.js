@@ -1,0 +1,1 @@
+initSidebarItems({"enum":[["trip_end",""],["trip_start",""]],"struct":[["TripRequest",""],["TripResult",""],["TripWaypoint",""]]});

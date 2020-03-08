@@ -1,0 +1,1 @@
+initSidebarItems({"struct":[["CNearestResult",""],["CNearestWaypoint",""],["NearestRequest",""],["NearestResult",""],["NearestWaypoint",""]]});
